@@ -12,7 +12,7 @@ sites:
     url: https://app.goestocampus.com/masuk
 
 status-website:
-  cname: status.goestocampus.com
+  baseUrl: /goestocampus-status
   name: Status Goes To Campus
   introTitle: "Status layanan Goes To Campus"
   introMessage: "Halaman ini diperiksa otomatis setiap 5 menit dan berjalan di luar Cloudflare, jadi tetap bisa dibuka saat layanan utama terganggu. Butuh bantuan? halo@goestocampus.com"
